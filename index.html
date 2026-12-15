@@ -47,13 +47,28 @@ h1{font-size:clamp(2rem,7.3vw,6.1rem);margin:.55rem 0 1.15rem} h1 span{display:b
 .section-copy{font:1.0625rem/1.52 Georgia,"Times New Roman",serif;max-width:48ch}
 .section-copy p+p{margin-top:.65em}
 @media(min-width:721px){.section-copy{padding-block-start:calc(.72rem * 1.5 + .55rem)}}
+#events .section-copy{padding-block-start:.8rem}
+#events .lead-photo{align-self:start;margin-inline:.35rem}
+@media(min-width:721px){
+  #events{grid-template-columns:repeat(12,minmax(0,1fr));gap:0;align-items:center}
+  #events .event-note{grid-area:1/1/2/6;z-index:1;background:#fff2d6;border:1px solid #c7b28a;padding:clamp(1rem,2.4vw,2rem);box-shadow:3px 6px 9px #4930154b}
+  #events .lead-photo{grid-area:1/5/2/-1;align-self:center;transform:rotate(1.3deg)}
+  #events img{aspect-ratio:16/10;object-position:center 42%}
+}
 .photos{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:clamp(.75rem,2.3vw,1.7rem);margin-block:.65rem .25rem}
 .photos .frame{position:relative;overflow:visible;border:1px solid #c7b28a;padding:clamp(.25rem,.8vw,.55rem);background:#fff2d6;box-shadow:3px 6px 9px #4930154b;transform:rotate(-1.5deg)}
 .photos .frame:last-child{transform:rotate(1.5deg)} .photos .frame::before{top:-.55rem;left:calc(50% - clamp(1rem,3.5vw,2rem));transform:rotate(7deg)} .photos .frame:last-child::before{transform:rotate(-8deg)}
 .photos img{aspect-ratio:16/9;object-position:center 61%}
 .join{border-block:2px dashed var(--red);background:#b8491b0c;padding-block:clamp(1.5rem,4vw,2.9rem)}
 footer{padding-block:1.1rem;gap:.4rem 1rem;color:var(--red)}
-@media(max-width:720px){.hero,.night,.join .wrap{grid-template-columns:minmax(0,1fr)} .hero{gap:1.5rem} h1{font-size:clamp(2.32rem,12.4vw,5.6rem)} .lead-photo{margin-inline:.35rem;transform:rotate(1deg)} .lead-photo::before,.lead-photo::after{width:3rem;height:1.25rem}.night{gap:.8rem}}
+@media(max-width:720px){
+  header{display:grid;grid-template-columns:minmax(0,1fr);padding-block:.65rem .15rem}
+  .photos{grid-template-columns:minmax(0,1fr);margin-inline:.35rem}
+  .photos .frame:last-child{display:none}
+  .photos img{aspect-ratio:4/3}
+  #events .lead-photo{margin-block:.6rem}
+  .hero,.night,.join .wrap{grid-template-columns:minmax(0,1fr)} .hero{gap:1.5rem} h1{font-size:clamp(2.32rem,12.4vw,5.6rem)} .lead-photo{margin-inline:.35rem;transform:rotate(1deg)} .lead-photo::before,.lead-photo::after{width:3rem;height:1.25rem}.night{gap:.8rem}
+}
 
 </style>
 </head>
@@ -61,7 +76,7 @@ footer{padding-block:1.1rem;gap:.4rem 1rem;color:var(--red)}
 <a class="skip" href="#main">Skip to content</a>
 <article class="poster" aria-labelledby="title">
 <div class="wrap">
-<header><span>CARNEGIE MELLON UNIVERSITY</span><nav aria-label="Main navigation"><a href="#game">Game nights</a><a href="#projects">Projects</a><a href="#join">Come play</a></nav></header>
+<header><span>CARNEGIE MELLON UNIVERSITY</span><nav aria-label="Main navigation"><a href="#game">Game nights</a><a href="#projects">Projects</a><a href="#events">Events</a><a href="#join">Come play</a></nav></header>
 </div>
 <main id="main">
 <div class="wrap">
@@ -74,7 +89,7 @@ footer{padding-block:1.1rem;gap:.4rem 1rem;color:var(--red)}
   </section>
   <section class="night" id="game" aria-labelledby="game-title">
     <div><p class="kicker">01 / Game nights</p><h2 id="game-title">Who do you trust?</h2></div>
-    <div class="section-copy"><p>We play social deduction games. You usually get a secret role and talk to the other players to figure out who’s on your team.</p>
+    <div class="section-copy"><p>We play social deduction games every other week. You usually get a secret role and talk to the other players to figure out who’s on your team.</p>
     <p>Some games we play are <cite>Blood on the Clocktower</cite>, <cite>Avalon</cite>, and <cite>Ultimate Werewolf</cite>.</p>
     </div>
     <div class="photos">
@@ -86,9 +101,15 @@ footer{padding-block:1.1rem;gap:.4rem 1rem;color:var(--red)}
     <div><p class="kicker">02 / Projects</p><h2 id="projects-title">Games we build</h2></div>
     <div class="section-copy"><p>We develop our own social deduction games and port existing ones to new formats. <cite><a href="https://clocktower.chrisshi.com">Clocktower Town</a></cite> is an example of bringing <cite>Blood on the Clocktower</cite> to the web.</p></div>
   </section>
+  <section class="night" id="events" aria-labelledby="events-title">
+    <div class="event-note"><p class="kicker">03 / Events</p><h2 id="events-title">Socials</h2>
+      <div class="section-copy"><p>We occasionally host socials where you can meet new people, take a break from studying, and grab some good food. Sometimes we bring a short game to break the ice, but you’re welcome to just hang out.</p></div>
+    </div>
+    <figure class="lead-photo"><div class="frame"><img src="sushi-social.webp" width="1200" height="900" loading="lazy" alt="Sushi trays and snacks on classroom tables as students chat nearby"></div></figure>
+  </section>
 </div>
 <section class="join" id="join" aria-labelledby="join-title"><div class="wrap">
-  <div><p class="kicker">03 / Come play</p><h2 id="join-title">Pull up a chair.</h2></div>
+  <div><p class="kicker">04 / Come play</p><h2 id="join-title">Pull up a chair.</h2></div>
   <div class="section-copy"><p>Never played? Come anyway. We’ll explain the rules before we start.</p><a class="button" href="https://tartanconnect.cmu.edu/socialdeduction/"><span class="button-label">Find us on TartanConnect</span><span class="button-stub" aria-hidden="true">↗</span></a></div>
 </div></section>
 </main>
