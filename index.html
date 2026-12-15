@@ -42,11 +42,12 @@ h1{font-size:clamp(2rem,7.3vw,6.1rem);margin:.55rem 0 1.15rem} h1 span{display:b
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
   .button:hover:not([data-torn]) .button-stub{transform:translate(5px,2px) rotate(5deg)}
 }
-.night,.join .wrap{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:1.15rem clamp(1.5rem,5vw,4rem)}
-.night{border-top:2px solid var(--red);padding-block:clamp(1.6rem,4vw,3rem)}
+.night{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:center;gap:1.15rem clamp(1.5rem,5vw,4rem);border-top:2px solid var(--red);padding-block:clamp(1.6rem,4vw,3rem)}
 .section-copy{font:1.0625rem/1.52 Georgia,"Times New Roman",serif;max-width:48ch}
 .section-copy p+p{margin-top:.65em}
-@media(min-width:721px){.section-copy{padding-block-start:calc(.72rem * 1.5 + .55rem)}}
+#projects{grid-template-columns:minmax(0,1fr);gap:.9rem}
+#projects .section-copy{max-width:62ch}
+#projects .section-copy a{color:var(--red)}
 #events .section-copy{padding-block-start:.8rem}
 #events .lead-photo{align-self:start;margin-inline:.35rem}
 @media(min-width:721px){
@@ -60,6 +61,12 @@ h1{font-size:clamp(2rem,7.3vw,6.1rem);margin:.55rem 0 1.15rem} h1 span{display:b
 .photos .frame:last-child{transform:rotate(1.5deg)} .photos .frame::before{top:-.55rem;left:calc(50% - clamp(1rem,3.5vw,2rem));transform:rotate(7deg)} .photos .frame:last-child::before{transform:rotate(-8deg)}
 .photos img{aspect-ratio:16/9;object-position:center 61%}
 .join{border-block:2px dashed var(--red);background:#b8491b0c;padding-block:clamp(1.5rem,4vw,2.9rem)}
+.join .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem 2rem}
+.join .section-copy{margin-top:.8rem}
+.join .button{margin-top:0}
+#partner{border-top:0}
+.attendance{display:flex;flex-wrap:wrap;gap:.7rem 1.5rem;margin:1.15rem 0 0;padding:0;list-style:none;font:700 .72rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.045em}
+.attendance strong{display:block;color:var(--red);font:900 clamp(1.9rem,4vw,3.2rem)/1 Arial,Helvetica,sans-serif;letter-spacing:-.065em}
 footer{padding-block:1.1rem;gap:.4rem 1rem;color:var(--red)}
 @media(max-width:720px){
   header{display:grid;grid-template-columns:minmax(0,1fr);padding-block:.65rem .15rem}
@@ -67,7 +74,7 @@ footer{padding-block:1.1rem;gap:.4rem 1rem;color:var(--red)}
   .photos .frame:last-child{display:none}
   .photos img{aspect-ratio:4/3}
   #events .lead-photo{margin-block:.6rem}
-  .hero,.night,.join .wrap{grid-template-columns:minmax(0,1fr)} .hero{gap:1.5rem} h1{font-size:clamp(2.32rem,12.4vw,5.6rem)} .lead-photo{margin-inline:.35rem;transform:rotate(1deg)} .lead-photo::before,.lead-photo::after{width:3rem;height:1.25rem}.night{gap:.8rem}
+  .hero,.night{grid-template-columns:minmax(0,1fr)} .hero{gap:1.5rem} h1{font-size:clamp(2.32rem,12.4vw,5.6rem)} .lead-photo{margin-inline:.35rem;transform:rotate(1deg)} .lead-photo::before,.lead-photo::after{width:3rem;height:1.25rem}.night{gap:.8rem}
 }
 
 </style>
@@ -109,14 +116,16 @@ footer{padding-block:1.1rem;gap:.4rem 1rem;color:var(--red)}
   </section>
 </div>
 <section class="join" id="join" aria-labelledby="join-title"><div class="wrap">
-  <div><p class="kicker">04 / Come play</p><h2 id="join-title">Pull up a chair.</h2></div>
-  <div class="section-copy"><p>Never played? Come anyway. We’ll explain the rules before we start.</p><a class="button" href="https://tartanconnect.cmu.edu/socialdeduction/"><span class="button-label">Find us on TartanConnect</span><span class="button-stub" aria-hidden="true">↗</span></a></div>
+  <div><p class="kicker">04 / Come play</p><h2 id="join-title">Pull up a chair.</h2><p class="section-copy">Never played? Come anyway. We’ll explain the rules before we start.</p></div>
+  <a class="button" href="https://tartanconnect.cmu.edu/socialdeduction/"><span class="button-label">Find us on TartanConnect</span><span class="button-stub" aria-hidden="true">↗</span></a>
 </div></section>
 <div class="wrap">
   <section class="night" id="partner" aria-labelledby="partner-title">
-    <div><p class="kicker">05 / Support the club</p><h2 id="partner-title">Partner with us</h2></div>
+    <div><p class="kicker">05 / Support the club</p><h2 id="partner-title">Partner with us</h2>
+      <ul class="attendance" aria-label="Game night attendance"><li><strong>15+</strong> Every game night</li><li><strong>30+</strong> On bigger nights</li></ul>
+    </div>
     <div class="section-copy">
-      <p>At least 15 people come to each game night, and some nights draw more than 30. It’s a chance to take a break from coursework and meet people you might not run into in class. Around the table, you learn to compare clues, make a case, and figure things out as a team.</p>
+      <p>Game night is a chance to take a break from coursework and meet people you might not run into in class. Around the table, you learn to compare clues, make a case, and figure things out as a team.</p>
       <p>If that sounds like something you’d like to support, you can help us buy more games or cover food for a game night or social.</p>
       <a class="button" href="https://tartanconnect.cmu.edu/socialdeduction/"><span class="button-label">Contact the club</span><span class="button-stub" aria-hidden="true">↗</span></a>
     </div>
