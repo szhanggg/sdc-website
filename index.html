@@ -97,10 +97,44 @@ body{
   background:linear-gradient(115deg,#e7d093c4,#d5b972b3 55%,#bfa05a9e);
   box-shadow:inset 0 1px 0 #fff7dca6,1px 2px 3px #4c361849;
 }
+.wall-papers{display:none}
+@media(min-width:80rem){
+  body{position:relative}
+  .poster{z-index:1}
+  .wall-papers{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none}
+  .wall-papers>div{position:absolute;box-shadow:1px 3px 4px #29261545,6px 12px 18px #29261550}
+  .wall-print{top:9rem;right:calc(50% + 33.25rem);width:9.25rem;padding:1.55rem .65rem 1rem;transform:rotate(-7deg);background:var(--grain),linear-gradient(140deg,#a86559,#87483f);color:#fff1d8;text-align:center;font:700 .7rem/1.35 var(--mono);letter-spacing:.08em}
+  .wall-print b{display:block;font:900 3.8rem/.95 Georgia,serif;margin-bottom:.5rem}
+  .wall-print::before{content:"";position:absolute;top:.45rem;left:calc(50% - .3rem);width:.6rem;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 25%,#e5d7a7,#9a8b61 50%,#51462e);box-shadow:2px 3px 4px #29261580}
+  .wall-postcard{top:5.7rem;left:calc(50% + 33.2rem);width:10rem;padding:.38rem;transform:rotate(7deg);background:#e2d5b5;color:#383d34;font:700 .62rem/1.4 var(--mono);letter-spacing:.09em}
+  .wall-postcard::before{content:"";position:absolute;top:-.4rem;left:37%;width:2.6rem;height:.85rem;transform:rotate(-10deg);background:#eadab3b3;box-shadow:1px 2px 2px #29261530}
+  .wall-postcard span{display:block;margin:.25rem .15rem 0}
+  .wall-landscape{display:block;width:100%;height:auto}
+  .wall-sticky{top:31rem;right:calc(50% + 33.15rem);width:7.6rem;padding:1.25rem .75rem .95rem;transform:rotate(6deg);background:linear-gradient(#c9ba78 14%,#e7d99b 15%,#ddce8b);color:#4b4128;font:italic 600 1rem/1.15 "Bradley Hand","Comic Sans MS",Georgia,serif}
+}
+@media(min-width:80rem) and (max-width:84rem){
+  .wall-print,.wall-sticky{scale:.68;transform-origin:right center}
+  .wall-postcard{scale:.64;transform-origin:left center}
+}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="wall-papers" aria-hidden="true">
+  <div class="wall-print"><b>?</b>GAME NIGHT<br>WHO DO YOU TRUST?</div>
+  <div class="wall-postcard">
+    <svg class="wall-landscape" viewBox="0 0 160 90" focusable="false">
+      <path fill="#d5b47b" d="M0 0h160v90H0z"/>
+      <circle cx="111" cy="23" r="11" fill="#ebcd8e"/>
+      <path fill="#777e65" d="M0 55 31 25l32 27 52-14 45 13v39H0z"/>
+      <path fill="#4b574e" d="M0 60h33V47h9v13h10V35h10v25h8V42h12v18h12V51h10v9h56v30H0z"/>
+      <path fill="#627477" d="M0 67h160v23H0z"/>
+      <path d="M13 68h134M21 68q18-28 37 0m3 0q18-28 37 0m3 0q18-28 37 0" fill="none" stroke="#d7b05f" stroke-width="2"/>
+    </svg>
+    <span>PITTSBURGH, PA</span>
+  </div>
+  <div class="wall-sticky">Compare stories.<br>Someone’s bluffing.</div>
+</div>
 <article class="poster" aria-labelledby="title">
 <div class="wrap">
 <header><span>CARNEGIE MELLON UNIVERSITY</span><nav aria-label="Main navigation"><a href="#game">Game nights</a><a href="#projects">Projects</a><a href="#events">Events</a><a href="#join">Come play</a></nav></header>
