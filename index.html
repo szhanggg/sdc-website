@@ -103,27 +103,42 @@ body{
   body{position:relative}
   .poster{z-index:1}
   .wall-papers{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none}
-  .wall-flyer{position:absolute;width:18rem;min-height:21rem;padding:2rem .85rem 1rem;border:1px solid #25201840;box-shadow:1px 3px 4px #29261545,6px 12px 18px #29261550;font:900 clamp(1.2rem,calc(5vw - 3rem),2.6rem)/.92 Arial,Helvetica,sans-serif;letter-spacing:-.05em;text-transform:uppercase}
+  .wall-stack{position:absolute;inset-block:clamp(1.6rem,5vw,4.8rem) 4rem;display:grid;grid-template-rows:repeat(4,minmax(0,1fr));align-items:center;width:clamp(21rem,22vw,24rem)}
+  .wall-flyer:first-child{align-self:start}
+  .wall-flyer:last-child{align-self:end}
+  .wall-left{right:calc(50% + 32rem);text-align:right}
+  .wall-right{left:calc(50% + 32rem);inset-block-start:clamp(3rem,7vw,7rem)}
+  .wall-flyer{position:relative;aspect-ratio:3/4;padding:2.6rem 2.75rem;border:1px solid #25201840;box-shadow:1px 3px 4px #29261545,6px 12px 18px #29261550;font:900 clamp(1.15rem,calc(7vw - 4.4rem),3rem)/.92 Arial,Helvetica,sans-serif;letter-spacing:-.05em;text-transform:uppercase}
   .wall-flyer b,.wall-flyer small{display:block}
   .wall-flyer small{margin-top:.65rem;font:700 .58rem/1.3 var(--mono);letter-spacing:.09em}
-  .wall-flyer .pin{top:.65rem;left:2.3rem}
-  .wall-jazz,.wall-repair{left:clamp(.65rem,calc(50% - 43rem),4rem)}
-  .wall-film,.wall-mic{right:clamp(.65rem,calc(50% - 43rem),4rem);text-align:right}
-  .wall-film .pin,.wall-mic .pin{left:auto;right:2.3rem}
-  .wall-jazz{top:3.75rem;transform:rotate(-5deg);color:#f0d286;background:var(--grain),radial-gradient(circle at 30% 73%,#d1a55a 0 10%,#283a43 10.5% 16%,transparent 16.5%),repeating-radial-gradient(circle at 30% 73%,#263d4a 0 3px,#33505e 4px 5px) 0 100%/100% 56% no-repeat,#385361}
-  .wall-film{top:9rem;transform:rotate(5deg);color:#ead9bb;background:var(--grain),repeating-linear-gradient(90deg,#ddcaa480 0 .65rem,transparent .65rem 1.15rem) 0 95%/100% .55rem no-repeat,linear-gradient(145deg,#402c3b 52%,#6e4a5a 52% 82%,#402c3b 82%)}
-  .wall-repair{top:32rem;min-height:18rem;transform:rotate(4deg);color:#fff0d4;background:var(--grain),repeating-linear-gradient(-45deg,#7f3f3155 0 .4rem,transparent .4rem .8rem) 0 100%/100% 32% no-repeat,#a45745}
-  .wall-mic{top:37rem;min-height:20rem;transform:rotate(-4deg);color:#344738;background:var(--grain),radial-gradient(circle at 74% 73%,#3f5747 0 13%,transparent 13.5% 20%,#798b6b 20.5% 24%,transparent 24.5%),#b5ba93}
+  .wall-flyer .pin{top:.8rem;left:3.2rem}
+  .wall-left .pin{left:auto;right:3.2rem}
+  .wall-jazz{transform:rotate(-4deg);color:#f0d286;background:var(--grain),radial-gradient(circle at 78% 69%,#d1a55a 0 7%,#283a43 8% 12%,transparent 13%),repeating-radial-gradient(circle at 78% 48%,#263d4a 0 3px,#33505e 4px 6px) 0 100%/100% 59% no-repeat,#385361}
+  .wall-film{transform:rotate(4deg);color:#ead9bb;background:var(--grain),repeating-linear-gradient(90deg,#ddcaa480 0 .65rem,transparent .65rem 1.15rem) 0 95%/100% .55rem no-repeat,linear-gradient(145deg,#402c3b 52%,#6e4a5a 52% 82%,#402c3b 82%)}
+  .wall-repair{transform:rotate(3deg);color:#fff0d4;background:var(--grain),repeating-linear-gradient(-45deg,#7f3f3155 0 .4rem,transparent .4rem .8rem) 0 100%/100% 39% no-repeat,#a45745}
+  .wall-mic{transform:rotate(-3deg);color:#344738;background:var(--grain),radial-gradient(circle at 29% 70%,#3f5747 0 13%,transparent 13.5% 20%,#798b6b 20.5% 24%,transparent 24.5%),#b5ba93}
+  .wall-clay{transform:rotate(-5deg);color:#51392c;background:var(--grain),radial-gradient(ellipse at 75% 70%,#784d36 0 17%,#bc8768 18% 29%,transparent 30%),#d3ae86}
+  .wall-radio{transform:rotate(4deg);color:#dae5d4;background:var(--grain),repeating-linear-gradient(0deg,#a4b99e5e 0 2px,transparent 2px 9px) 0 85%/100% 28% no-repeat,#4b625c}
+  .wall-print{transform:rotate(3deg);color:#493652;background:var(--grain),linear-gradient(44deg,#97849e 34%,transparent 34%),#c6aec4}
+  .wall-swap{transform:rotate(-4deg);color:#573925;background:var(--grain),repeating-linear-gradient(135deg,#a16a423f 0 12px,transparent 12px 24px) 0 100%/100% 39% no-repeat,#d9b477}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="wall-papers" aria-hidden="true">
-  <div class="wall-flyer wall-jazz"><span class="pin"></span><b>Jazz<br>Night</b><small>Student jam</small></div>
-  <div class="wall-flyer wall-film"><span class="pin"></span><b>Film<br>Club</b><small>Screening</small></div>
-  <div class="wall-flyer wall-repair"><span class="pin"></span><b>Repair<br>Café</b><small>Makers club</small></div>
-  <div class="wall-flyer wall-mic"><span class="pin"></span><b>Open<br>Mic</b><small>Campus arts</small></div>
+  <div class="wall-stack wall-left">
+    <div class="wall-flyer wall-jazz"><span class="pin"></span><b>Jazz<br>Night</b><small>Student jam</small></div>
+    <div class="wall-flyer wall-repair"><span class="pin"></span><b>Repair<br>Café</b><small>Makers club</small></div>
+    <div class="wall-flyer wall-clay"><span class="pin"></span><b>Clay<br>Club</b><small>Open studio</small></div>
+    <div class="wall-flyer wall-print"><span class="pin"></span><b>Print<br>Fair</b><small>Zines &amp; posters</small></div>
+  </div>
+  <div class="wall-stack wall-right">
+    <div class="wall-flyer wall-film"><span class="pin"></span><b>Film<br>Club</b><small>Screening</small></div>
+    <div class="wall-flyer wall-mic"><span class="pin"></span><b>Open<br>Mic</b><small>Campus arts</small></div>
+    <div class="wall-flyer wall-radio"><span class="pin"></span><b>Radio<br>Club</b><small>On the air</small></div>
+    <div class="wall-flyer wall-swap"><span class="pin"></span><b>Book<br>Swap</b><small>Bring a book</small></div>
+  </div>
 </div>
 <article class="poster" aria-labelledby="title">
 <span class="pin" aria-hidden="true"></span><span class="pin" aria-hidden="true"></span>
