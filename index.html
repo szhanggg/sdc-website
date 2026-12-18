@@ -104,21 +104,52 @@ body{
   .poster{z-index:1}
   .wall-papers{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none}
   .wall-cover{position:absolute;padding:.35rem;background:#c7b695;box-shadow:2px 4px 6px #28241966,8px 18px 24px #28241960}
-  .wall-cover img{display:block;width:100%;height:auto;opacity:.88;filter:saturate(.67) contrast(.93) sepia(.1)}
+  .wall-cover svg{display:block;width:100%;height:auto;filter:saturate(.82)}
+  .wall-cover text{fill:#f4e3bf;font:900 20px/1 Georgia,serif;text-anchor:middle;letter-spacing:1px}
   .wall-cover .pin{top:.75rem;left:50%}
-  .wall-clocktower{top:2%;right:calc(50% + 9rem);width:44rem;transform:rotate(-8deg)}
-  .wall-avalon{top:29%;left:calc(50% + 12rem);width:41rem;transform:rotate(9deg)}
-  .wall-werewolf{bottom:1%;right:calc(50% + 6rem);width:53rem;transform:rotate(6deg)}
+  .wall-clocktower{top:2%;right:calc(50% + 19rem);width:33rem;transform:rotate(-7deg)}
+  .wall-avalon{top:19%;left:calc(50% + 22rem);width:30rem;transform:rotate(8deg)}
+  .wall-werewolf{top:49%;right:calc(50% + 23rem);width:32rem;transform:rotate(5deg)}
+  .wall-secret{bottom:2%;left:calc(50% + 20rem);width:34rem;transform:rotate(-6deg)}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="wall-papers" aria-hidden="true">
-  <!-- Box photography: Asmodee (Clocktower and Avalon) and Bézier Games (Ultimate Werewolf). -->
-  <div class="wall-cover wall-clocktower"><span class="pin"></span><img src="clocktower.webp" width="460" height="700" alt="" loading="lazy"></div>
-  <div class="wall-cover wall-avalon"><span class="pin"></span><img src="avalon.webp" width="450" height="740" alt="" loading="lazy"></div>
-  <div class="wall-cover wall-werewolf"><span class="pin"></span><img src="werewolf.webp" width="720" height="550" alt="" loading="lazy"></div>
+  <div class="wall-cover wall-clocktower"><span class="pin"></span>
+    <svg viewBox="0 0 240 320" focusable="false">
+      <path fill="#13233d" d="M0 0h240v320H0z"/><circle cx="120" cy="125" r="94" fill="#b84a30"/>
+      <path d="m0 207 52-45 30 33v79H0zm240 0-52-45-30 33v79h82z" fill="#284461"/>
+      <path d="M66 320V144H56l22-22v-18l14-10 28-80 28 80 14 10v18l22 22h-10v176zM0 250h240v70H0z" fill="#111929"/>
+      <circle cx="120" cy="157" r="33" fill="#e2cba4"/><path d="M120 133v24l21 14" fill="none" stroke="#111929" stroke-width="6"/>
+      <text x="120" y="276">BLOOD ON THE<tspan x="120" dy="25">CLOCKTOWER</tspan></text>
+    </svg>
+  </div>
+  <div class="wall-cover wall-avalon"><span class="pin"></span>
+    <svg viewBox="0 0 240 320" focusable="false">
+      <path fill="#153041" d="M0 0h240v320H0z"/><path fill="#246174" d="M0 0h240v176L120 254 0 176z"/><circle cx="120" cy="128" r="83" fill="#5b9b93"/>
+      <path d="M55 137 44 84l46 24 30-45 30 45 46-24-11 53z" fill="#183a4d"/>
+      <path d="m120 28 14 36v106h36v12h-42v38l9 9-17 16-17-16 9-9v-38H70v-12h36V64z" fill="#e8d6a8"/>
+      <text x="120" y="276">THE RESISTANCE<tspan x="120" dy="25">AVALON</tspan></text>
+    </svg>
+  </div>
+  <div class="wall-cover wall-werewolf"><span class="pin"></span>
+    <svg viewBox="0 0 240 270" focusable="false">
+      <path fill="#261822" d="M0 0h240v270H0z"/><circle cx="120" cy="105" r="91" fill="#b7502e"/><circle cx="120" cy="105" r="72" fill="#da9450"/>
+      <path d="M0 270v-99l21 31 16-23 42 46h82l39-49 14 19 26-28v103z" fill="#592c29"/>
+      <path d="M38 270q24-89 44-123l-6-30 16 10v-24l16 12 21-17 35-40 6 4-28 33 20-10-2 7-24 23-4 18 12 10-6 16 20 34 38 77zM0 218h240v52H0z" fill="#201720"/>
+      <text x="120" y="235">ULTIMATE<tspan x="120" dy="24">WEREWOLF</tspan></text>
+    </svg>
+  </div>
+  <div class="wall-cover wall-secret"><span class="pin"></span>
+    <svg viewBox="0 0 240 265" focusable="false">
+      <path fill="#b75231" d="M0 0h240v265H0z"/>
+      <path d="m120 127-28-127h56zm0 0L216 0h24v37zm0 0 120-30v60zm0 0 120 90v48h-24zm0 0 28 138H92zm0 0L24 265H0v-48zm0 0L0 157V97zm0 0L0 37V0h24z" fill="#382721"/>
+      <path d="M25 127Q120 44 215 127q-95 83-190 0z" fill="#ecd9b2"/><circle cx="120" cy="127" r="30" fill="#241b19"/>
+      <path fill="#382721" d="M0 214h240v51H0z"/><text x="120" y="246">SECRET HITLER</text>
+    </svg>
+  </div>
 </div>
 <article class="poster" aria-labelledby="title">
 <span class="pin" aria-hidden="true"></span><span class="pin" aria-hidden="true"></span>
