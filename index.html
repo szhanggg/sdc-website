@@ -103,32 +103,30 @@ body{
   body{position:relative}
   .poster{z-index:1}
   .wall-papers{display:block;position:absolute;inset:0;overflow:hidden;pointer-events:none}
-  .wall-stack{position:absolute;inset-block:clamp(1.6rem,5vw,4.8rem) 4rem;display:grid;align-items:center;width:clamp(27rem,28vw,31rem)}
+  .wall-stack{position:absolute;inset-block:clamp(1.6rem,5vw,4.8rem) 4rem;display:grid;align-items:center;width:clamp(31rem,33vw,38rem)}
   .wall-flyer:first-child{align-self:start}
   .wall-flyer:last-child{align-self:end}
-  .wall-left{right:calc(50% + 32rem);text-align:right;justify-items:end;grid-template-rows:minmax(0,.92fr) minmax(0,1.18fr) minmax(0,.82fr) minmax(0,1.08fr)}
-  .wall-right{left:calc(50% + 32rem);inset-block-start:clamp(3rem,7vw,7rem);justify-items:start;grid-template-rows:minmax(0,1.24fr) minmax(0,.84fr) minmax(0,1.03fr) minmax(0,.89fr)}
+  .wall-left{right:calc(50% + 25rem);text-align:right;justify-items:end;grid-template-rows:minmax(0,.92fr) minmax(0,1.18fr) minmax(0,.82fr) minmax(0,1.08fr)}
+  .wall-right{left:calc(50% + 26rem);inset-block-start:clamp(3rem,7vw,7rem);justify-items:start;grid-template-rows:minmax(0,1.24fr) minmax(0,.84fr) minmax(0,1.03fr) minmax(0,.89fr)}
   .wall-flyer{position:relative;aspect-ratio:3/4;padding:2.6rem 2.75rem;border:1px solid #25201840;box-shadow:1px 3px 4px #29261545,6px 12px 18px #29261550;font:900 clamp(1.15rem,calc(7vw - 4.4rem),3rem)/.92 Arial,Helvetica,sans-serif;letter-spacing:-.05em;text-transform:uppercase}
   .wall-flyer b,.wall-flyer small{display:block}
   .wall-flyer small{margin-top:.65rem;font:700 .58rem/1.3 var(--mono);letter-spacing:.09em}
   .wall-flyer .pin{top:.8rem;left:3.2rem}
   .wall-left .pin{left:auto;right:3.2rem}
   .wall-jazz{transform:rotate(-4deg);color:#f0d286;background:var(--grain),radial-gradient(circle at 78% 69%,#d1a55a 0 7%,#283a43 8% 12%,transparent 13%),repeating-radial-gradient(circle at 78% 48%,#263d4a 0 3px,#33505e 4px 6px) 0 100%/100% 59% no-repeat,#385361}
-  .wall-film{transform:rotate(4deg);color:#ead9bb;background:var(--grain),repeating-linear-gradient(90deg,#ddcaa480 0 .65rem,transparent .65rem 1.15rem) 0 95%/100% .55rem no-repeat,linear-gradient(145deg,#402c3b 52%,#6e4a5a 52% 82%,#402c3b 82%)}
-  .wall-repair{transform:rotate(3deg);color:#fff0d4;background:var(--grain),repeating-linear-gradient(-45deg,#7f3f3155 0 .4rem,transparent .4rem .8rem) 0 100%/100% 39% no-repeat,#a45745}
   .wall-mic{transform:rotate(-3deg);color:#344738;background:var(--grain),radial-gradient(circle at 29% 70%,#3f5747 0 13%,transparent 13.5% 20%,#798b6b 20.5% 24%,transparent 24.5%),#b5ba93}
-  .wall-clay{transform:rotate(-5deg);color:#51392c;background:var(--grain),radial-gradient(ellipse at 75% 70%,#784d36 0 17%,#bc8768 18% 29%,transparent 30%),#d3ae86}
-  .wall-radio{transform:rotate(4deg);color:#dae5d4;background:var(--grain),repeating-linear-gradient(0deg,#a4b99e5e 0 2px,transparent 2px 9px) 0 85%/100% 28% no-repeat,#4b625c}
   .wall-print{transform:rotate(3deg);color:#493652;background:var(--grain),linear-gradient(44deg,#97849e 34%,transparent 34%),#c6aec4}
   .wall-swap{transform:rotate(-4deg);color:#573925;background:var(--grain),repeating-linear-gradient(135deg,#a16a423f 0 12px,transparent 12px 24px) 0 100%/100% 39% no-repeat,#d9b477}
-  .wall-jazz,.wall-radio{width:100%;aspect-ratio:4/5}
-  .wall-repair{width:93%;aspect-ratio:4/5;translate:-1.15rem -3rem}
-  .wall-clay{width:96%;aspect-ratio:5/7;translate:.65rem 1.8rem}
+  .wall-jazz{width:100%;aspect-ratio:4/5}
   .wall-print{width:90%;aspect-ratio:5/6;translate:-.6rem 0}
-  .wall-film{width:96%;aspect-ratio:5/7;translate:-.5rem 1rem}
   .wall-mic{width:88%;aspect-ratio:4/5;translate:1.35rem 1.65rem}
-  .wall-radio{translate:-.45rem -1.6rem}
   .wall-swap{width:95%;aspect-ratio:4/5;translate:.7rem 0}
+  .wall-art{padding:.75rem;background:var(--grain),#dcd0b6}
+  .wall-art svg{display:block;width:100%;height:100%}
+  .wall-geo{width:104%;aspect-ratio:6/5;transform:translate(-1rem,-3rem) rotate(5deg)}
+  .wall-botan{width:91%;aspect-ratio:5/7;transform:translate(.4rem,1rem) rotate(-7deg);background:var(--grain),#e2d9bf}
+  .wall-ridge{width:109%;aspect-ratio:4/3;transform:translate(-.75rem,0) rotate(4deg)}
+  .wall-ink{width:94%;aspect-ratio:3/4;transform:translate(.5rem,-2rem) rotate(-5deg);background:var(--grain),#dfd7c6}
 }
 </style>
 </head>
@@ -137,14 +135,31 @@ body{
 <div class="wall-papers" aria-hidden="true">
   <div class="wall-stack wall-left">
     <div class="wall-flyer wall-jazz"><span class="pin"></span><b>Jazz<br>Night</b><small>Student jam</small></div>
-    <div class="wall-flyer wall-repair"><span class="pin"></span><b>Repair<br>Café</b><small>Makers club</small></div>
-    <div class="wall-flyer wall-clay"><span class="pin"></span><b>Clay<br>Club</b><small>Open studio</small></div>
+    <div class="wall-flyer wall-art wall-geo"><span class="pin"></span>
+      <svg viewBox="0 0 300 250" preserveAspectRatio="xMidYMid slice" focusable="false">
+        <path fill="#d5a755" d="M0 0h300v250H0z"/><path fill="#385361" d="M74 0h113v250H74z"/><path fill="#a45745" d="M189 250V84a83 83 0 0 1 0 166M95 104a61 61 0 0 1 61-61v61z"/><circle cx="144" cy="171" r="47" fill="#e2d7be"/><circle cx="144" cy="171" r="25" fill="#d5a755"/><path d="M115 0h96l-96 87z" fill="#2c3231"/>
+      </svg>
+    </div>
+    <div class="wall-flyer wall-art wall-botan"><span class="pin"></span>
+      <svg viewBox="0 0 250 350" focusable="false">
+        <ellipse cx="128" cy="168" rx="77" ry="135" fill="#cdc4a6"/><path d="M145 315Q104 249 122 165t-8-123" fill="none" stroke="#475646" stroke-width="3"/>
+        <path d="M127 271Q78 248 74 217q39 5 53 54m-8-42q19-59 61-62-8 39-61 62m6-73Q83 137 77 103q44 12 48 53m3-31q9-49 42-63-1 35-42 63m-4-48Q96 66 95 39q25 9 29 38" fill="#79866a" stroke="#475646" stroke-width="2"/><circle cx="115" cy="41" r="5" fill="#a45745"/>
+      </svg>
+    </div>
     <div class="wall-flyer wall-print"><span class="pin"></span><b>Print<br>Fair</b><small>Zines &amp; posters</small></div>
   </div>
   <div class="wall-stack wall-right">
-    <div class="wall-flyer wall-film"><span class="pin"></span><b>Film<br>Club</b><small>Screening</small></div>
+    <div class="wall-flyer wall-art wall-ridge"><span class="pin"></span>
+      <svg viewBox="0 0 320 240" preserveAspectRatio="xMidYMid slice" focusable="false">
+        <path fill="#d2b88a" d="M0 0h320v240H0z"/><circle cx="133" cy="68" r="27" fill="#ad5945"/><path d="m0 147 61-34 40 22 49-58 66 56 48-30 56 37v100H0z" fill="#718379"/><path d="m150 77-30 36 25-8 15 2z" fill="#e0d8c0"/><path d="m0 171 105-45 60 41 59-22 96 11v84H0z" fill="#49635f"/><path d="M0 182q93-19 170 8t150-18v68H0z" fill="#30474c"/><path d="M101 200h81m-40 12h74m-107 11h49" stroke="#a0a296" stroke-width="2"/>
+      </svg>
+    </div>
     <div class="wall-flyer wall-mic"><span class="pin"></span><b>Open<br>Mic</b><small>Campus arts</small></div>
-    <div class="wall-flyer wall-radio"><span class="pin"></span><b>Radio<br>Club</b><small>On the air</small></div>
+    <div class="wall-flyer wall-art wall-ink"><span class="pin"></span>
+      <svg viewBox="0 0 240 320" focusable="false">
+        <path d="M17 198h207v24H17zm20 36h168v10H37zm-20 27h207v39H17z" fill="#85948a" opacity=".55"/><path d="M152 95c-57-52-102 44-50 73 37 22 70-12 64-43" fill="none" stroke="#333936" stroke-width="10" stroke-linecap="round"/><path d="M95 277q8-46-5-77m37 82q-6-42 9-74m17 62q0-30 14-50" fill="none" stroke="#4f5c51" stroke-width="2"/><path d="M154 166h12v12h-12z" fill="#a45745"/>
+      </svg>
+    </div>
     <div class="wall-flyer wall-swap"><span class="pin"></span><b>Book<br>Swap</b><small>Bring a book</small></div>
   </div>
 </div>
